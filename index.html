@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórmula 1 - Noticias y Temporada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <!-- HEADER: incluye logo, navegación y CTA -->
+    <header class="site-header" role="banner" aria-label="header">
+        <div class="header-inner">
+            <a class="logo" href="index.html" aria-label="Inicio - Sitio fan de Fórmula 1">F1 Fan</a>
+            <nav class="main-nav" role="navigation" aria-label="nav">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a href="about.html">Acerca</a></li>
+                    <li><a href="races.html">Carreras</a></li>
+                    <li><a href="#calendario">Clasificaciones</a></li>
+                    <li><a href="https://www.formula1.com/" target="_blank" rel="noopener noreferrer">Sitio oficial <span class="visually-hidden">(se abre en nueva pestaña)</span></a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <button type="button" class="cta" data-target="#formulario" aria-controls="formulario">Suscribirme</button>
+                <button type="button" class="cta secondary" data-target="#contacto" aria-controls="contacto">Contacto</button>
+            </div>
+        </div>
+        <p class="site-tagline">Cobertura del cierre de la temporada 2021 de la Fórmula 1.</p>
+        <p class="site-description">Este compendio visual repasa las batallas que definieron el título 2021, rescata historias de pilotos y documenta cómo terminó cada escudería antes del parón invernal.</p>
+        <p class="site-disclaimer">Nota: esta página funciona como un proyecto de accesibilidad para experimentar distintos entornos y patrones inclusivos dentro de una web de fans.</p>
+    </header>
+
+    <div class="hero-banner" aria-hidden="true" role="presentation">
+        <img src="https://phantom-marca.unidadeditorial.es/69bcdbd5420e0489b8271de5cb17e17b/resize/1320/f/jpg/assets/multimedia/imagenes/2021/02/08/16127882297184.jpg" alt="" loading="lazy">
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" role="main" aria-label="main">
+        <h1 id="pagina-2021">Resumen accesible de la temporada 2021 de Fórmula 1</h1>
+        <!-- SECTION: IMAGES -->
+        <section id="pilotos" class="seccion" role="none">
+            <h2 id="h-pilotos">Pilotos destacados</h2>
+            <p>Los protagonistas del título 2021 demostraron una mezcla de experiencia, juventud y audacia circuito tras circuito. Este bloque resume cómo cerraron el año los contendientes directos.</p>
+            <p>Junto con la velocidad pura, consideramos la gestión de neumáticos y la consistencia en fines de semana triples; aquí se muestran los nombres que dominaron las sesiones decisivas hasta Abu Dhabi.</p>
+            <div class="galeria">
+                <figure>
+                    <img src="https://www.f1mania.net/wp-content/uploads/2021/12/XPB_1126223_HiRes.jpg" alt="Max Verstappen, piloto de Red Bull Racing celebrando el título 2021" loading="lazy">
+                    <figcaption>Max Verstappen</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://www.bosshunting.com.au/wp-content/uploads/2021/07/sir-lewis-hamilton-contract-extension-mercedes-f1-2021.jpg" alt="Lewis Hamilton, piloto de Mercedes en 2021" loading="lazy">
+                    <figcaption>Lewis Hamilton</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://i.pinimg.com/originals/ce/1d/62/ce1d626c49b0018820bcc96fcc63f709.jpg" alt="Charles Leclerc, piloto de Ferrari" loading="lazy">
+                    <figcaption>Charles Leclerc</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- SECTION: TABLE -->
+        <section id="calendario" class="seccion" role="none">
+            <h2 id="h-calendario">Clasificación final de pilotos 2021</h2>
+            <p>La tabla recoge el resultado tras el Gran Premio de Abu Dhabi 2021: cada punto ganado fue clave en la batalla más cerrada de los últimos años entre Max Verstappen y Lewis Hamilton.</p>
+            <p>También puedes repasar cómo se desarrolló el calendario de ese año con los hitos principales en <a href="races.html#calendario">la página de carreras 2021</a>.</p>
+            <div class="table-wrapper">
+            <table class="styled-table" aria-describedby="tabla-desc" aria-label="Clasificación final de pilotos 2021">
+                <caption id="tabla-desc">Pilotos y puntos acumulados en 2021</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Pos.</th>
+                        <th scope="col">Piloto</th>
+                        <th scope="col">Equipo</th>
+                        <th scope="col">Puntos</th>
+                    </tr>
+                </thead>
+                <tbody id="standings-body">
+                    <!-- Filas generadas dinámicamente desde el array de pilotos -->
+                </tbody>
+            </table>
+            </div>
+        </section>
+
+        <!-- SECTION: VIDEO -->
+        <section id="video" class="seccion" role="none" aria-labelledby="h-video">
+            <h2 id="h-video">F1 para principiantes con CC y AD</h2>
+            <p>Reproduce la guía “F1 para principiantes: todo lo que necesitas saber”, donde repasamos qué es un Gran Premio, cómo funcionan las escuderías, las banderas y las estrategias básicas. Mantén activadas las pistas de CC y AD para no perderte ningún concepto.</p>
+            <div class="video-wrapper" role="group" aria-labelledby="h-video" aria-describedby="video-notes video-longdesc">
+                <div class="video-embed">
+                    <iframe src="https://www.youtube.com/embed/-K_atYbCaE4" title="Guía F1 para principiantes" loading="lazy" allowfullscreen></iframe>
+                </div>
+                <div id="video-notes" class="video-accessibility-notes">
+                    <p class="pill cc"><strong>CC</strong>: Pulsa el botón CC del reproductor para subtítulos en español generados por el canal.</p>
+                    <p class="pill ad"><strong>AD</strong>: Consulta la audiodescripción textual expandible justo debajo del video.</p>
+                </div>
+            </div>
+            <details id="video-longdesc">
+                <summary>Descripción alternativa detallada</summary>
+                <p>Se ven dos presentadores (Jaime y Rodrigo) sentados en un estudio con fondo negro y acentos rojos. Conversan sobre las características principales de la F1 —equipos, calendario, estructura de un fin de semana, pits, neumáticos, banderas y sistema de puntos— mientras aparecen subtítulos grandes para cada tema. A medida que mencionan cada concepto, se insertan imágenes breves de autos corriendo, vistas de pits, banderas de colores y gráficos con compuestos suave/medio/duro. Ellos permanecen frente a la cámara sin realizar demostraciones físicas; la conversación y el material de apoyo ilustran toda la explicación.</p>
+            </details>
+            <p class="video-external-link"><a href="https://www.youtube.com/watch?v=-K_atYbCaE4" target="_blank" rel="noopener noreferrer">Abrir el video en YouTube (se abre en una pestaña nueva)</a></p>
+        </section>
+
+        <!-- SECTION: FORM -->
+        <section id="formulario" class="seccion" role="none">
+            <h2 id="h-formulario">Suscríbete a noticias y alertas</h2>
+            <p>Aquí puedes recibir reportes diarios con análisis de las sesiones finales de 2021 y avisos previos a la pretemporada.</p>
+            <p>Tu suscripción también desbloquea resúmenes con datos de los pilotos favoritos y accesos a boletines de estrategia publicados durante el invierno 2021-22. Si deseas ampliar contexto oficial, <a href="https://www.fia.com/news" target="_blank" rel="noopener noreferrer">visita las noticias recientes de la FIA</a>.</p>
+            <p id="contacto" class="visually-hidden">Contacto: correo ejemplo@f1fan.example - Tel: +34 600 000 000</p>
+            <form action="#" method="post" aria-describedby="form-desc form-status">
+                <p id="form-desc">Recibe noticias, resultados y alertas sobre la temporada de F1.</p>
+
+                <fieldset>
+                    <legend>Información de suscripción</legend>
+
+                    <label for="nombre">Nombre <span class="required-indicator" aria-hidden="true">*</span><span class="visually-hidden"> (campo obligatorio)</span>:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required aria-required="true" aria-describedby="error-nombre">
+                    <span id="error-nombre" class="visually-hidden" aria-live="assertive"></span>
+
+                    <label for="email">Correo electrónico <span class="required-indicator" aria-hidden="true">*</span><span class="visually-hidden"> (campo obligatorio)</span>:</label>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com" required aria-required="true" aria-describedby="error-email">
+                    <span id="error-email" class="visually-hidden" aria-live="assertive"></span>
+
+                    <label for="mensaje">Mensaje o comentario <span class="required-indicator" aria-hidden="true">*</span><span class="visually-hidden"> (campo obligatorio)</span>:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué te gustaría recibir" required aria-required="true" aria-describedby="error-mensaje"></textarea>
+                    <span id="error-mensaje" class="visually-hidden" aria-live="assertive"></span>
+
+                    <label for="interes">Interés:</label>
+                    <select id="interes" name="interes">
+                        <option value="resultados" selected>Resultados y clasificaciones</option>
+                        <option value="noticias">Noticias y rumores</option>
+                        <option value="estadisticas">Estadísticas y análisis</option>
+                    </select>
+                    
+                                        <!-- Nuevo: elegir piloto favorito -->
+                                        <fieldset id="piloto-radios-fieldset">
+                                            <legend>Elige tu piloto favorito</legend>
+                                            <div id="piloto-radios"><!-- radios generados dinámicamente --></div>
+                                            <div id="piloto-otro-container" style="display:none;">
+                                                <label for="piloto-otro-text">Escribe el nombre del piloto:</label>
+                                                <input type="text" id="piloto-otro-text" name="piloto_otro_name" placeholder="Nombre del piloto" aria-describedby="error-piloto-otro">
+                                                <span id="error-piloto-otro" class="visually-hidden" aria-live="assertive"></span>
+                                            </div>
+                                        </fieldset>
+                </fieldset>
+
+                <div id="form-status" role="status" aria-live="polite" aria-atomic="true" class="visually-hidden" tabindex="-1"></div>
+
+                <!-- Área dinámica con estadísticas/análisis del piloto seleccionado -->
+                <div id="pilot-analysis" class="visually-hidden" aria-live="polite" aria-atomic="true" tabindex="-1"></div>
+
+                <button type="submit" title="Suscribirse">Suscribirse</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo" aria-label="footer">
+        <div class="footer-inner">
+            <p>&copy; 2021 - Sitio fan de la F1</p>
+            <p>Contacto: <a href="mailto:ejemplo@f1fan.example">ejemplo@f1fan.example</a> | Tel: +34 600 000 000</p>
+            <p>Fuentes: <a href="https://www.formula1.com/" target="_blank" rel="noopener noreferrer">formula1</a></p>
+        </div>
+    </footer>
+        <script>
+            (function(){
+                var form = document.querySelector('form');
+                var status = document.getElementById('form-status');
+                var analysisEl = document.getElementById('pilot-analysis');
+
+                function showMessage(message, isError){
+                    status.textContent = message;
+                    status.classList.remove('visually-hidden');
+                    status.style.padding = '0.5rem';
+                    status.style.background = isError ? '#fff1f0' : '#e8f5e9';
+                    status.style.color = isError ? '#8a1f1f' : '#1b5e20';
+                }
+
+                var pilots = [
+                    { id: 'verstappen', name: 'Max Verstappen', team: 'Red Bull Racing', points: 395.5, description: 'Campeón 2021 tras ganar la final de Abu Dhabi con ritmo constante y estrategia agresiva.' },
+                    { id: 'hamilton', name: 'Lewis Hamilton', team: 'Mercedes', points: 387.5, description: 'Subcampeón con ocho victorias en 2021 y la experiencia que mantuvo viva la lucha hasta la última vuelta.' },
+                    { id: 'bottas', name: 'Valtteri Bottas', team: 'Mercedes', points: 226, description: 'Aseguró el tercer puesto general con podios regulares y una victoria en Turquía.' },
+                    { id: 'perez', name: 'Sergio Pérez', team: 'Red Bull Racing', points: 190, description: 'Fundamental en la defensa estratégica para Verstappen y ganador en Azerbaiyán.' },
+                    { id: 'sainz', name: 'Carlos Sainz', team: 'Ferrari', points: 164.5, description: 'Debutó con Ferrari sumando cuatro podios y superando a su compañero en puntos.' },
+                    { id: 'norris', name: 'Lando Norris', team: 'McLaren', points: 160, description: 'Sorprendió con poles y podios que mantuvieron a McLaren en la pelea por el tercer puesto.' },
+                    { id: 'leclerc', name: 'Charles Leclerc', team: 'Ferrari', points: 159, description: 'Logró poles brillantes en Mónaco y Azerbaiyán, quedando a un punto de Norris.' },
+                    { id: 'ricciardo', name: 'Daniel Ricciardo', team: 'McLaren', points: 115, description: 'Ganó el GP de Italia devolviendo a McLaren a lo más alto tras casi una década.' },
+                    { id: 'gasly', name: 'Pierre Gasly', team: 'AlphaTauri', points: 110, description: 'Constancia sobresaliente con P3 en Azerbaiyán y múltiples top 5.' },
+                    { id: 'alonso', name: 'Fernando Alonso', team: 'Alpine', points: 81, description: 'Regresó a F1 sumando podio en Qatar y liderando a Alpine en estrategia.' },
+                    { id: 'ocon', name: 'Esteban Ocon', team: 'Alpine', points: 74, description: 'Ganador del GP de Hungría tras una defensa impecable frente a Vettel.' },
+                    { id: 'vettel', name: 'Sebastian Vettel', team: 'Aston Martin', points: 43, description: 'Subcampeón en Bakú y protagonista en Hungría antes de la descalificación técnica.' },
+                    { id: 'stroll', name: 'Lance Stroll', team: 'Aston Martin', points: 34, description: 'Sumó puntos valiosos en circuitos mixtos y bajo lluvia intensa.' },
+                    { id: 'tsunoda', name: 'Yuki Tsunoda', team: 'AlphaTauri', points: 32, description: 'Rookie que cerró fuerte con P4 en Abu Dhabi mostrando su progreso.' },
+                    { id: 'russell', name: 'George Russell', team: 'Williams', points: 16, description: 'Consiguió su primer podio en Bélgica bajo la lluvia y llevó a Williams a Q3 frecuentes.' },
+                    { id: 'raikkonen', name: 'Kimi Räikkönen', team: 'Alfa Romeo', points: 10, description: 'Se despidió de F1 sumando puntos en Hungría, Rusia y México.' },
+                    { id: 'latifi', name: 'Nicholas Latifi', team: 'Williams', points: 7, description: 'Marcó puntos en Hungría y Bélgica apoyando el repunte del equipo.' },
+                    { id: 'giovinazzi', name: 'Antonio Giovinazzi', team: 'Alfa Romeo', points: 3, description: 'Lució ritmo a una vuelta y sumó puntos en Mónaco y Arabia Saudita.' },
+                    { id: 'schumacher', name: 'Mick Schumacher', team: 'Haas', points: 0, description: 'Rookie enfocado en completar carreras con un monoplaza en desarrollo.' },
+                    { id: 'mazepin', name: 'Nikita Mazepin', team: 'Haas', points: 0, description: 'Aprendió en su primer año con Haas participando en la mayoría de los Grandes Premios.' }
+                ];
+
+                function findPilotById(id){ return pilots.find(function(p){ return p.id === id; }) || null; }
+
+                function renderPilots(){
+                    var tbody = document.getElementById('standings-body'); tbody.innerHTML = '';
+                    pilots.forEach(function(p, idx){
+                        var tr = document.createElement('tr');
+                        var th = document.createElement('th'); th.setAttribute('scope','row'); th.textContent = (idx+1); tr.appendChild(th);
+                        var tdName = document.createElement('td'); tdName.textContent = p.name; tr.appendChild(tdName);
+                        var tdTeam = document.createElement('td'); tdTeam.textContent = p.team; tr.appendChild(tdTeam);
+                        var tdPoints = document.createElement('td'); tdPoints.textContent = p.points; tr.appendChild(tdPoints);
+                        tbody.appendChild(tr);
+                    });
+
+                    // Radios: only first 5 pilots + 'Otro'
+                    var radiosContainer = document.getElementById('piloto-radios'); radiosContainer.innerHTML = '';
+                    var topFive = pilots.slice(0,5);
+                    topFive.forEach(function(p){
+                        var div = document.createElement('div');
+                        var input = document.createElement('input'); input.type = 'radio'; input.id = 'piloto-' + p.id; input.name = 'piloto'; input.value = p.id;
+                        // No pilot preselected by default to avoid showing messages antes de completar el formulario
+                        var label = document.createElement('label'); label.setAttribute('for', input.id); label.textContent = p.name;
+                        div.appendChild(input); div.appendChild(label); radiosContainer.appendChild(div);
+                    });
+
+                    // 'Otro' option
+                    var otroDiv = document.createElement('div');
+                    var otroInput = document.createElement('input'); otroInput.type = 'radio'; otroInput.id = 'piloto-otro'; otroInput.name = 'piloto'; otroInput.value = 'otro';
+                    var otroLabel = document.createElement('label'); otroLabel.setAttribute('for', otroInput.id); otroLabel.textContent = 'Otro';
+                    otroDiv.appendChild(otroInput); otroDiv.appendChild(otroLabel); radiosContainer.appendChild(otroDiv);
+
+                    // Hide/clear 'otro' text input container by default
+                    var otroContainer = document.getElementById('piloto-otro-container');
+                    otroContainer.style.display = 'none';
+                    otroContainer.setAttribute('aria-hidden', 'true');
+                    var otroText = document.getElementById('piloto-otro-text');
+                    if(otroText) { otroText.value = ''; }
+                }
+
+                renderPilots();
+
+                // Field-level error spans
+                var errNombre = document.getElementById('error-nombre');
+                var errEmail = document.getElementById('error-email');
+                var errMensaje = document.getElementById('error-mensaje');
+                var errPilotoOtro = document.getElementById('error-piloto-otro');
+
+                function setFieldError(field, message){
+                    var errEl = null;
+                    if(field.id === 'nombre') errEl = errNombre;
+                    else if(field.id === 'email') errEl = errEmail;
+                    else if(field.id === 'mensaje') errEl = errMensaje;
+                    else if(field.id === 'piloto-otro-text' || field.name === 'piloto_otro_name') errEl = errPilotoOtro;
+                    if(errEl){ errEl.textContent = message; errEl.classList.remove('visually-hidden'); field.setAttribute('aria-describedby', errEl.id); }
+                }
+                function clearFieldError(field){
+                    var errEl = null;
+                    if(field.id === 'nombre') errEl = errNombre;
+                    else if(field.id === 'email') errEl = errEmail;
+                    else if(field.id === 'mensaje') errEl = errMensaje;
+                    else if(field.id === 'piloto-otro-text' || field.name === 'piloto_otro_name') errEl = errPilotoOtro;
+                    if(errEl){ errEl.textContent = ''; errEl.classList.add('visually-hidden'); field.removeAttribute('aria-describedby'); }
+                }
+
+                function validateForm(){
+                    var nombre = form.nombre.value.trim();
+                    var email = form.email.value.trim();
+                    var mensaje = form.mensaje.value.trim();
+                    var selected = form.querySelector('input[name="piloto"]:checked');
+                    var firstInvalid = null;
+                    // clear previous
+                    clearFieldError(form.nombre); clearFieldError(form.email); clearFieldError(form.mensaje); if(document.getElementById('piloto-otro-text')) clearFieldError(document.getElementById('piloto-otro-text')); status.classList.add('visually-hidden');
+
+                    if(!nombre){ setFieldError(form.nombre, 'El nombre es obligatorio'); firstInvalid = firstInvalid || form.nombre; }
+                    if(!email){ setFieldError(form.email, 'El correo electrónico es obligatorio'); firstInvalid = firstInvalid || form.email; }
+                    if(!mensaje){ setFieldError(form.mensaje, 'El mensaje es obligatorio'); firstInvalid = firstInvalid || form.mensaje; }
+                    if(!selected){ showMessage('Selecciona un piloto favorito', true); if(!firstInvalid) { var radiosFieldset = document.getElementById('piloto-radios-fieldset'); firstInvalid = radiosFieldset; } }
+
+                    // If 'otro' selected, require the text
+                    if(selected && selected.value === 'otro'){
+                        var otherInput = document.getElementById('piloto-otro-text');
+                        if(!otherInput || !otherInput.value.trim()){
+                            setFieldError(otherInput, 'Por favor escribe el nombre del piloto');
+                            firstInvalid = firstInvalid || otherInput;
+                        }
+                    }
+
+                    return firstInvalid;
+                }
+
+                // Attach listeners to radios to update analysis and clear errors; also handle showing the 'otro' input
+                function attachRadioListeners(){
+                    var radios = form.querySelectorAll('input[name="piloto"]');
+                    radios.forEach(function(r){
+                        r.addEventListener('change', function(){
+                            // If the chosen is 'otro', show the text input; otherwise hide it
+                            var otroContainer = document.getElementById('piloto-otro-container');
+                            var otroText = document.getElementById('piloto-otro-text');
+                            if(r.value === 'otro'){
+                                otroContainer.style.display = '';
+                                otroContainer.removeAttribute('aria-hidden');
+                                if(otroText) { otroText.focus(); }
+                            } else {
+                                otroContainer.style.display = 'none';
+                                otroContainer.setAttribute('aria-hidden', 'true');
+                                if(otroText){ clearFieldError(otroText); }
+                            }
+
+                            // clear any field-level error associated with the piloto selection
+                            if(r.id !== 'piloto-otro') clearFieldError(r);
+
+                            // Nota: ya no mostramos un mensaje breve al seleccionar un piloto
+                            // para evitar anuncios automáticos no deseados mientras el usuario
+                            // todavía está completando el formulario.
+                            // Ensure detailed analysis is hidden while the user is still selecting
+                            if(analysisEl){ analysisEl.classList.add('visually-hidden'); analysisEl.textContent = ''; }
+                            // Do not update detailed analysis until the user submits the form
+                        });
+                    });
+                }
+
+                attachRadioListeners();
+
+                // Mensaje breve para la selección (cuando el usuario selecciona un piloto): solo piloto y equipo
+                function buildSelectionMessage(pilotValue){
+                    if(!pilotValue) return '';
+                    var pilotFull = '';
+                    var team = '';
+                    if(pilotValue === 'otro'){
+                        pilotFull = (document.getElementById('piloto-otro-text') && document.getElementById('piloto-otro-text').value.trim()) || '';
+                        if(pilotFull) return 'Apoyas a ' + pilotFull + '.';
+                        return 'Has seleccionado "Otro" como piloto favorito.';
+                    }
+                    var pilot = findPilotById(pilotValue);
+                    pilotFull = (pilot && pilot.name) || '';
+                    team = (pilot && pilot.team) || '';
+                    if(pilotFull && team) return 'Apoyas a ' + pilotFull + ' del equipo ' + team + '.';
+                    if(pilotFull) return 'Apoyas a ' + pilotFull + '.';
+                    return '';
+                }
+
+                // Mensaje completo para el envío: incluye saludo, descripción del piloto y las preferencias seleccionadas
+                function buildSubmitMessage(nombre, pilotValue){
+                    var parts = [];
+                    if(nombre) parts.push('Felicidades, ' + nombre + '!');
+
+                    var pilotFull = '';
+                    var team = '';
+                    var position = '';
+                    var points = '';
+                    if(pilotValue === 'otro'){
+                        pilotFull = (document.getElementById('piloto-otro-text') && document.getElementById('piloto-otro-text').value.trim()) || '';
+                    } else {
+                        var pilot = findPilotById(pilotValue);
+                        pilotFull = (pilot && pilot.name) || '';
+                        team = (pilot && pilot.team) || '';
+                        points = (pilot && pilot.points) != null ? String(pilot.points) : '';
+                        // determine position based on pilots array ordering
+                        var idx = pilots.findIndex(function(p){ return p.id === pilotValue; });
+                        if(idx >= 0) position = String(idx + 1);
+                    }
+
+                    if(pilotFull && team) parts.push('Apoyas a ' + pilotFull + ' del equipo ' + team + '.');
+                    else if(pilotFull) parts.push('Apoyas a ' + pilotFull + '.');
+
+                    // Add position/points info when available
+                    if(position || points){
+                        var posText = position ? ('actualmente ocupa la posición ' + position) : '';
+                        var ptsText = points ? ('con ' + points + ' puntos') : '';
+                        var combined = [posText, ptsText].filter(Boolean).join(' ');
+                        if(combined) parts.push(combined + '.');
+                    }
+
+                    var interestMap = {
+                        'resultados': 'resultados y clasificaciones',
+                        'noticias': 'noticias y rumores',
+                        'estadisticas': 'estadísticas y análisis'
+                    };
+                    var interesVal = (form && form.interes && form.interes.value) ? form.interes.value : '';
+                    if(interesVal && interestMap[interesVal]){
+                        parts.push('Recibirás ' + interestMap[interesVal] + ' sobre este piloto.');
+                    }
+
+                    return parts.join(' ');
+                }
+
+                form.addEventListener('submit', function(e){
+                    e.preventDefault();
+                    var firstInvalid = validateForm();
+                    if(firstInvalid){
+                        try{ firstInvalid.focus(); }catch(err){}
+                        return;
+                    }
+                    var selected = form.querySelector('input[name="piloto"]:checked');
+                    var selectedVal = selected && selected.value;
+                    var msg = buildSubmitMessage(form.nombre.value.trim(), selectedVal);
+                    showMessage('Gracias por suscribirte. ' + msg, false);
+                    // Do not show the detailed analysis panel here; keep only the top confirmation message
+                    if(analysisEl){ analysisEl.classList.add('visually-hidden'); analysisEl.textContent = ''; }
+                    form.reset();
+                    renderPilots(); // re-render radios and hide 'otro'
+                    attachRadioListeners();
+                });
+
+                function updatePilotAnalysis(pilotValue){
+                    if(!pilotValue){ analysisEl.classList.add('visually-hidden'); return; }
+                    if(pilotValue === 'otro'){
+                        var otherName = (document.getElementById('piloto-otro-text') && document.getElementById('piloto-otro-text').value.trim()) || 'Piloto';
+                        analysisEl.textContent = otherName + ' es un piloto personalizado. No hay estadísticas en la clasificación para este nombre.';
+                        analysisEl.classList.remove('visually-hidden');
+                        return;
+                    }
+                    var pilot = findPilotById(pilotValue); var pilotFull = (pilot && pilot.name) || '';
+                    var rows = document.querySelectorAll('.styled-table tbody tr'); var position = ''; var points = '';
+                    for(var i=0;i<rows.length;i++){
+                        var cells = rows[i].querySelectorAll('th, td');
+                        var pilotCell = (cells[1] && cells[1].textContent || '').trim();
+                        if(pilotCell && pilotCell.indexOf(pilotFull.split(' ')[0]) !== -1){ position = (cells[0] && cells[0].textContent || '').trim(); points = (cells[3] && cells[3].textContent || '').trim(); break; }
+                    }
+                    var text = '';
+                    if(pilotFull){ text += pilotFull + ' actualmente ocupa la posición ' + (position || 'N/A') + ' con ' + (points || '0') + ' puntos.'; text += ' Seguimiento: recibirás estadísticas y análisis periódicos sobre su rendimiento.'; }
+                    analysisEl.textContent = text; analysisEl.classList.remove('visually-hidden');
+                }
+
+                // No inicializar análisis al cargar: esperar a que el usuario seleccione un piloto
+            })();
+        </script>
+</body>
+</html>

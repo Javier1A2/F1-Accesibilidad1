@@ -1,0 +1,270 @@
+/* Estilos básicos para el sitio F1 */
+:root{
+  /* Paleta inspirada en el sitio oficial de F1 */
+  --page-bg: #0f1114;      /* fondo principal de la página (muy oscuro) */
+  --surface: #15161a;      /* superficies / tarjetas oscuras */
+  --surface-2:#1b1c20;     /* superficie elevada */
+  --accent: #e10600;       /* rojo F1 característico */
+  --accent-strong:#e10600; /* rojo F1 más adecuado para contraste */
+  --accent-pulse:#ff2d55;  /* color secundario para badges/etiquetas */
+  --muted:#e6e6e6;         /* texto principal claro */
+  --muted-dim:#bdbdbd;     /* texto secundario */
+  --card-1:var(--surface); /* alias */
+  --card-2:var(--surface-2);
+  --pilot-card:#18181b;    /* fondo específico para tarjetas de pilotos */
+  --page-accent-bg: linear-gradient(90deg, rgba(0,0,0,0.6), rgba(10,10,10,0.6));
+}
+/* Box sizing global para un comportamiento predecible */
+*, *::before, *::after { box-sizing: border-box; }
+html, body{
+  height:100%;
+  background:#05070b; /* más oscuro para contraste constante */
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin:0;
+  color:var(--muted);
+  line-height:1.5;
+}
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  line-height:1.6;
+}
+/* enlaces de contenido con alto contraste */
+body a:not(.main-nav a):not(.cta):not(.cta.secondary){
+  color:#4cc3ff;
+  text-decoration:underline;
+}
+body a:not(.main-nav a):not(.cta):not(.cta.secondary):hover,
+body a:not(.main-nav a):not(.cta):not(.cta.secondary):focus{
+  color:#8ae8ff;
+}
+/* Fuente más agradable */
+body, input, textarea, button {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+/* Skip link - visible on focus */
+.skip-link{
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus{
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  background: var(--card);
+  color: var(--muted);
+  padding: .5rem .75rem;
+  z-index:1000;
+  border-radius:4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.skip-link:focus{
+  background: #ffffff;
+  color: #000000;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+header{
+  background: linear-gradient(90deg,var(--header-bg), #111111);
+  color:var(--accent-text);
+  padding:0;
+  text-align:center;
+  border-top:4px solid var(--accent);
+}
+header{
+  background: linear-gradient(90deg, #0b0c0e, #111214);
+  color:var(--muted);
+  border-top:4px solid var(--accent);
+}
+.hero-banner{
+  max-width:1200px;
+  margin:0 auto 1.5rem;
+  border-radius:16px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,0.05);
+  box-shadow:0 20px 60px rgba(0,0,0,0.45);
+}
+.hero-banner img{width:100%;display:block;height:auto;filter:saturate(1.1)}
+.required-indicator{color:var(--accent-strong);font-weight:700;margin-left:.25rem}
+/* Header layout when includes logo, nav and CTAs */
+.site-header{padding:0;border-bottom:4px solid rgba(0,0,0,0.03)}
+.site-header .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1100px;margin:0 auto;padding:.75rem 1rem}
+.logo{font-weight:700;color:var(--accent-text);text-decoration:none;font-size:1.25rem}
+.site-tagline{margin:0;padding:.25rem 1rem 1rem;color:rgba(255,255,255,0.95);text-align:center}
+.main-nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--accent-text);text-decoration:none;padding:.35rem .45rem;border-radius:4px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.06)}
+.main-nav a:hover, .main-nav a:focus{background:rgba(255,255,255,0.12);box-shadow:none}
+.main-nav a[aria-current="page"]{background:rgba(255,255,255,0.12);box-shadow:inset 0 -3px 0 var(--accent)}
+.header-cta{display:flex;gap:.5rem}
+.cta{background:var(--accent);color:var(--accent-text);padding:.45rem .65rem;border-radius:4px;text-decoration:none;font-weight:600}
+.cta.secondary{background:transparent;border:1px solid rgba(255,255,255,0.18);color:var(--accent-text)}
+.cta:focus{outline:3px solid rgba(255,255,255,0.85);outline-offset:2px}
+.site-header{padding:0;border-bottom:1px solid rgba(255,255,255,0.04)}
+.site-header .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1200px;margin:0 auto;padding:.85rem 1rem}
+.logo{font-weight:800;color:var(--muted);text-decoration:none;font-size:1.15rem;letter-spacing:0.6px}
+.site-tagline{margin:0;padding:.25rem 1rem 1rem;color:var(--muted-dim);text-align:center;font-size:.95rem}
+.main-nav ul{display:flex;gap:.6rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--muted);text-decoration:none;padding:.5rem .65rem;border-radius:6px;background:transparent;border:1px solid transparent}
+.main-nav a:hover, .main-nav a:focus{background:rgba(255,255,255,0.03);color:var(--muted);border-color:rgba(255,255,255,0.04)}
+.main-nav a[aria-current="page"]{background:rgba(255,255,255,0.04);box-shadow:inset 0 -3px 0 var(--accent)}
+.header-cta{display:flex;gap:.5rem;align-items:center}
+.cta{background:var(--accent-strong);color:#fff;padding:.6rem .9rem;border-radius:24px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(225,16,0,0.12)}
+.cta.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.cta:focus{outline:3px solid rgba(225,16,0,0.40);outline-offset:3px}
+nav:not(.main-nav){
+  background:var(--card-2);
+  padding:0.75rem 1rem;
+}
+nav:not(.main-nav){
+  background:transparent; /* no sobreescribir el header */
+  padding:0.5rem 1rem;
+}
+nav:not(.main-nav) ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0;justify-content:center}
+nav:not(.main-nav) a{color:var(--muted);text-decoration:none}
+/* Indicador de foco accesible para teclado */
+/* Prefer :focus-visible when available to avoid outlines on mouse click */
+a:focus, button:focus, input:focus, textarea:focus {
+  outline: 3px solid #1e88e5; /* fallback focus for browsers without :focus-visible */
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+a:focus, button:focus, input:focus, textarea:focus {
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid #1e88e5; /* azul vivo para foco en tema claro */
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+main{max-width:1000px;margin:1.5rem auto;padding:1.5rem 1rem;background:transparent}
+main{max-width:1100px;margin:1.5rem auto;padding:1.5rem 1rem;background:transparent}
+/* Secciones transparentes para dejar ver el fondo rojizo del body */
+.seccion{background:transparent}
+.table-wrapper{background:transparent}
+/* Galerías: .gallery (EN) y .galeria (ES) mantienen estilos consistentes */
+.gallery, .galeria{display:flex;gap:1rem;flex-wrap:wrap}
+.gallery figure, .galeria figure{background:var(--pilot-card);padding:0.5rem;border-radius:8px;min-width:220px;box-shadow:0 6px 14px rgba(0,0,0,0.06)}
+.gallery img, .galeria img{display:block;width:100%;height:auto;border-radius:4px}
+.gallery, .galeria{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:center}
+.gallery figure, .galeria figure{background:var(--pilot-card);padding:0.6rem;border-radius:10px;min-width:220px;box-shadow:0 10px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.02)}
+.gallery img, .galeria img{display:block;width:100%;height:auto;border-radius:6px}
+/* Figcaption: mantener el mismo fondo y remover bloques blancos visibles */
+figure figcaption{background:transparent;margin-top:.5rem;padding:0;color:var(--muted-dim)}
+/* Asegurar que las imágenes y figuras no desborden en dispositivos pequeños */
+.gallery figure, .galeria figure{flex:1 1 220px;max-width:48%;}
+.gallery{align-items:flex-start}
+/* Sección genérica */
+.seccion{margin:1.25rem 0;padding:0.25rem}
+.seccion h2{color:var(--muted);margin-bottom:.5rem}
+.seccion{margin:1.25rem 0;padding:0.25rem;background:transparent}
+.seccion h2{color:var(--muted);margin-bottom:.75rem;font-size:1.45rem}
+.video-wrapper{margin:1rem 0;padding:1rem;border-radius:14px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03)}
+.video-embed{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.45)}
+.video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.video-accessibility-notes{display:flex;flex-direction:column;gap:.5rem;margin-top:.85rem}
+.pill{padding:.65rem .85rem;border-radius:999px;font-size:.9rem;font-weight:600;display:inline-flex;align-items:center;gap:.35rem}
+.pill strong{font-size:.95rem}
+.pill.cc{background:rgba(76,195,255,0.15);color:#cdefff;border-left:4px solid #4cc3ff}
+.pill.ad{background:rgba(225,16,0,0.18);color:#ffd7d3;border-left:4px solid var(--accent-strong)}
+#video details{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.05);border-radius:10px;padding:.75rem 1rem;margin-top:1rem}
+#video summary{cursor:pointer;font-weight:600;color:var(--muted)}
+#video details p{margin:.5rem 0 0;color:var(--muted-dim)}
+.video-external-link{margin-top:.75rem}
+.video-external-link a{font-weight:600}
+.table-wrapper{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0.25rem 0}
+
+table{width:100%;border-collapse:collapse;background:var(--card);color:var(--muted)}
+th,td{padding:0.6rem;border-bottom:1px solid #e6e6e6;text-align:left}
+caption{caption-side:top;padding:.5rem;font-weight:bold}
+table{width:100%;border-collapse:collapse;background:transparent;color:var(--muted)}
+th,td{padding:0.85rem;border-bottom:1px solid rgba(255,255,255,0.04);text-align:left}
+caption{caption-side:top;padding:.5rem;font-weight:700;color:var(--muted-dim)}
+/* Estilos de tabla con colores y filas alternadas */
+.styled-table thead th{
+  background:var(--header-bg);
+  color:var(--accent-text);
+  font-weight:700;
+}
+.styled-table thead th{
+  background:transparent;color:var(--muted);font-weight:800;border-bottom:2px solid rgba(255,255,255,0.06)
+}
+.styled-table tbody tr:nth-child(even){
+  background:var(--card-3);
+}
+.styled-table tbody tr:nth-child(even){background:rgba(255,255,255,0.01)}
+.styled-table tbody tr:hover{background:#f1f3f5}
+.styled-table tbody tr:hover{background:rgba(255,255,255,0.02)}
+.styled-table td{color:var(--muted)}
+.styled-table td{color:var(--muted)}
+.table-wrapper{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0.25rem 0}
+
+/* Form and controls */
+form{background:var(--card-1);padding:1rem;border-radius:6px;display:grid;gap:.6rem}
+label{font-size:.95rem;color:var(--muted-dim)}
+input,textarea,select{padding:.5rem;border-radius:4px;border:1px solid #d1d1d1;background:var(--card);color:var(--muted)}
+button{background:var(--accent);color:var(--accent-text);border:none;padding:.6rem 1rem;border-radius:4px;cursor:pointer}
+button:hover, button:active{filter:brightness(.95)}
+form{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));padding:1rem;border-radius:8px;display:grid;gap:.75rem;border:1px solid rgba(255,255,255,0.03)}
+label{font-size:.95rem;color:var(--muted-dim)}
+input,textarea,select{padding:.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.04);background:#0d0e10;color:var(--muted)}
+button{background:var(--accent-strong);color:#fff;border:none;padding:.65rem 1rem;border-radius:6px;cursor:pointer;font-weight:700}
+button:hover, button:active{filter:brightness(.95);box-shadow:0 6px 18px rgba(225,16,0,0.12)}
+/* Footer tweaks */
+footer{background:var(--card-2);text-align:center;padding:1rem;margin-top:1.5rem;color:var(--muted-dim)}
+footer{background:transparent;text-align:center;padding:1.25rem;margin-top:1.5rem;color:var(--muted-dim);border-top:1px solid rgba(255,255,255,0.03)}
+/* Utilidad para contenido oculto pero accesible */
+.visually-hidden{
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap; /* added line */
+}
+@media (max-width:600px){
+  nav ul{flex-direction:column;align-items:center}
+  .gallery{flex-direction:column}
+}
+
+/* Contenedor para tablas responsivas */
+.table-wrapper{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0.25rem 0}
+
+@media (max-width:600px){
+  .gallery figure{max-width:100%;}
+  input, textarea, button{width:100%;}
+}
+/* Accessibility overrides: stronger contrast for Lighthouse audits */
+:root{
+  --accent-strong: #b30b00; /* darker red for better contrast */
+  --muted: #f2f2f2;         /* ensure main text is very light */
+  --muted-dim: #d1d1d1;     /* secondary text */
+}
+
+/* Ensure navigation links are white and clearly visible */
+.main-nav a{ color: #ffffff !important; }
+.main-nav a:hover, .main-nav a:focus { background: rgba(255,255,255,0.08) !important; color: #ffffff !important; }
+
+/* Buttons and CTAs use darker red with white text for contrast */
+.cta, button, .cta:link, .cta:visited { background: var(--accent-strong) !important; color: #ffffff !important; }
+
+/* Strong, visible focus outlines */
+a:focus, button:focus, input:focus, textarea:focus, select:focus { outline: 4px solid #ffffff !important; outline-offset: 3px; }
+
+/* Table header should have solid dark surface and white text */
+.styled-table thead th { background: var(--surface-2) !important; color: #ffffff !important; }
+
+/* Inputs: ensure border contrast */
+input, textarea, select { border: 1px solid rgba(255,255,255,0.08) !important; color: var(--muted) !important; background: #0d0e10 !important; }
+
+/* Figcaptions and small text use high-contrast color */
+figure figcaption, .gallery figcaption, .galeria figcaption { color: var(--muted-dim) !important; }
+
+/* Footer links contrast */
+footer a { color: #ffffff !important; }

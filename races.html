@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreras - F1 Fan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+    <header class="site-header" role="banner" aria-label="header">
+        <div class="header-inner">
+            <a class="logo" href="index.html" aria-label="Inicio - Sitio fan de Fórmula 1">F1 Fan</a>
+            <nav class="main-nav" role="navigation" aria-label="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Acerca</a></li>
+                    <li><a href="races.html" aria-current="page">Carreras</a></li>
+                    <li><a href="#calendario">Clasificaciones</a></li>
+                    <li><a href="https://www.formula1.com/" target="_blank" rel="noopener noreferrer">Sitio oficial <span class="visually-hidden">(se abre en nueva pestaña)</span></a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a class="cta" href="#formulario">Suscribirme</a>
+                <a class="cta secondary" href="#contacto">Contacto</a>
+            </div>
+        </div>
+        <p class="site-tagline">Calendario de carreras y resultados recientes.</p>
+    </header>
+
+    <main id="main-content" role="main" aria-label="main">
+        <h1>Calendario de Carreras 2021</h1>
+        <p>Este resumen recopila cómo se disputaron los Grandes Premios de la temporada 2021, marcada por el duelo Verstappen vs. Hamilton.</p>
+        <p>Incluimos hitos por circuito para contextualizar lo ocurrido antes del cierre del año.</p>
+        <section id="calendario" class="seccion" aria-labelledby="h-calendario" role="none">
+            <h2 id="h-calendario">Principales fechas 2021</h2>
+            <p>Los 22 Grandes Premios se extendieron de marzo a diciembre. Estas fueron algunas de las paradas clave:</p>
+            <ul>
+                <li>GP Baréin — 28 de marzo: victoria inaugural de Hamilton tras duelo rueda a rueda.</li>
+                <li>GP Azerbaiyán — 6 de junio: Pérez ganó mientras Verstappen abandonó con reventón.</li>
+                <li>GP Gran Bretaña — 18 de julio: polémico toque entre Hamilton y Verstappen en Copse.</li>
+                <li>GP Italia (Monza) — 12 de septiembre: 1-2 de McLaren con Ricciardo y Norris.</li>
+                <li>GP Brasil — 14 de noviembre: remontada histórica de Hamilton desde el fondo.</li>
+                <li>GP Abu Dhabi — 12 de diciembre: definición del título con Verstappen campeón en la última vuelta.</li>
+            </ul>
+        </section>
+
+        <section class="seccion" aria-labelledby="h-results" role="none">
+            <h2 id="h-results">Resultados destacados</h2>
+            <p>La recta final estuvo dominada por Mercedes y Red Bull: Hamilton encadenó victorias en Brasil, Catar y Arabia Saudita, mientras Verstappen aseguró puntos clave con podios consecutivos.</p>
+            <p>Ferrari selló el tercer puesto de constructores gracias a la regularidad de Sainz y Leclerc, y Alpine sorprendió con el triunfo de Ocon en Hungría.</p>
+        </section>
+
+        <section id="formulario" class="seccion" aria-labelledby="h-formulario" role="none">
+            <h2 id="h-formulario">Suscríbete a alertas de GP</h2>
+            <p id="form-desc-races">Recibe avisos antes de cada Gran Premio y resúmenes de prácticas libres.</p>
+            <p>Las alertas también te llevan análisis sobre los neumáticos escogidos y los cambios en reglamentos para cada fin de semana.</p>
+            <form action="#" method="post" aria-describedby="form-desc-races">
+                <label for="email-races">Correo:</label>
+                <input id="email-races" name="email-races" type="email" placeholder="tu@correo.com" required>
+                <button type="submit">Recibir alertas</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo" aria-label="footer">
+        <div class="footer-inner">
+            <p>&copy; 2021 - F1 Fan</p>
+            <p>Contacto: <a href="mailto:ejemplo@f1fan.example">ejemplo@f1fan.example</a></p>
+        </div>
+    </footer>
+</body>
+</html>

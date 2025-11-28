@@ -84,10 +84,10 @@
         </section>
 
         <!-- SECTION: VIDEO -->
-        <section id="video" class="seccion" role="none" aria-labelledby="h-video">
+        <section id="video" class="seccion" role="none">
             <h2 id="h-video">F1 para principiantes con CC y AD</h2>
             <p>Reproduce la guía “F1 para principiantes: todo lo que necesitas saber”, donde repasamos qué es un Gran Premio, cómo funcionan las escuderías, las banderas y las estrategias básicas. Mantén activadas las pistas de CC y AD para no perderte ningún concepto.</p>
-            <div class="video-wrapper" role="group" aria-labelledby="h-video" aria-describedby="video-notes video-longdesc">
+            <div class="video-wrapper" aria-describedby="video-notes video-longdesc">
                 <div class="video-embed">
                     <iframe src="https://www.youtube.com/embed/-K_atYbCaE4" title="Guía F1 para principiantes" loading="lazy" allowfullscreen></iframe>
                 </div>
@@ -220,15 +220,21 @@
                     topFive.forEach(function(p){
                         var div = document.createElement('div');
                         var input = document.createElement('input'); input.type = 'radio'; input.id = 'piloto-' + p.id; input.name = 'piloto'; input.value = p.id;
-                        // No pilot preselected by default to avoid showing messages antes de completar el formulario
-                        var label = document.createElement('label'); label.setAttribute('for', input.id); label.textContent = p.name;
+                        // No pilot preselected by default to avoid showing mensajes antes de completar el formulario
+                        var label = document.createElement('label');
+                        var labelId = 'label-' + input.id;
+                        label.setAttribute('for', input.id); label.id = labelId; label.textContent = p.name;
+                        input.setAttribute('aria-labelledby', labelId);
+                        input.setAttribute('aria-label', p.name);
                         div.appendChild(input); div.appendChild(label); radiosContainer.appendChild(div);
                     });
 
                     // 'Otro' option
                     var otroDiv = document.createElement('div');
                     var otroInput = document.createElement('input'); otroInput.type = 'radio'; otroInput.id = 'piloto-otro'; otroInput.name = 'piloto'; otroInput.value = 'otro';
-                    var otroLabel = document.createElement('label'); otroLabel.setAttribute('for', otroInput.id); otroLabel.textContent = 'Otro';
+                    var otroLabel = document.createElement('label'); var otroLabelId = 'label-' + otroInput.id; otroLabel.setAttribute('for', otroInput.id); otroLabel.id = otroLabelId; otroLabel.textContent = 'Otro';
+                    otroInput.setAttribute('aria-labelledby', otroLabelId);
+                    otroInput.setAttribute('aria-label', 'Otro piloto favorito');
                     otroDiv.appendChild(otroInput); otroDiv.appendChild(otroLabel); radiosContainer.appendChild(otroDiv);
 
                     // Hide/clear 'otro' text input container by default
